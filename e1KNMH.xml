@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--KNMH CLAVE 9-->
+
+<root>
+    <!-- RAiz-->
+
+    <element>
+        Contenido del elemento 1
+    </element>
+    <!-- Primer elemento con información -->
+
+    <element2 atributo="valor">
+        Contenido del elemento 2
+    </element2>
+    <!-- Segundo elemento que contiene un atributo y su contenido -->
+
+    <element3>
+        <!-- Tercer elemento que contiene otro elemento dentro -->
+
+        <subelement>
+            Contenido del subelemento
+        </subelement>
+        <!-- Elemento secundario dentro de element3 -->
+
+    </element3>
+    <!-- Cierre del tercer elemento -->
+
+</root>
+<!-- Cierre del elemento principal -->

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- ELEMENTOS XML-->
+<!--KNMH CLAVE 9-->
+
+<ListaInvitación>
+    <!-- Elemento raíz que contiene la lista de invitados -->
+
+    <familia>
+        <!-- Contiene la información de los familiares -->
+
+        <tia>
+            <!-- Contiene los datos de las tías -->
+
+            <nombre>Noemy</nombre>
+            <!-- Nombre de la primera tía -->
+
+            <nombre>Leslie</nombre>
+            <!-- Nombre de la segunda tía -->
+
+        </tia>
+        <!-- Cierre de la información de las tías -->
+
+    </familia>
+    <!-- Cierre de la familia -->
+
+</ListaInvitación>
+<!-- Cierre del elemento raíz -->

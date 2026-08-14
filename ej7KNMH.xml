@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--KNMH CLAVE 9-->
+
+<usuario>
+    <!-- Elemento raíz que contiene la información del usuario -->
+
+    <nombre>Noemy Mejia</nombre>
+    <!-- Nombre de la persona -->
+
+    <email>karenmejia@emilianisomascos.edu.gt</email>
+    <!-- Correo electrónico de la persona -->
+
+    <activo>true</activo>
+    <!-- Indica si el usuario está activo -->
+
+</usuario>
+<!-- Cierre del elemento raíz -->

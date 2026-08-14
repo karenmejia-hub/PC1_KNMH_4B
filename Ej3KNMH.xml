@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--KNMH CLAVE 9-->
+<categoría nombre="Tecnología">
+    <!-- Categoría principal del libro -->
+
+    <libro titulo="Learning Amazon Web Services" autor="Noemy Mejia">
+        <!-- Contiene el título y autor del libro como atributos -->
+
+        <precio>20 USD</precio>
+        <!-- Precio del libro -->
+
+    </libro>
+    <!-- Cierre del elemento libro -->
+
+</categoría>
+<!-- Cierre de la categoría -->
+ 

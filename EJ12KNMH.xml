@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- CONTENIDO XML-->
+<amigo>
+    <!-- Elemento raíz que contiene la información de los amigos -->
+
+    <nombre>Noemy</nombre>
+    <!-- Nombre del primer amigo -->
+
+    <nombre>Sarita</nombre>
+    <!-- Nombre del segundo amigo -->
+
+</amigo>
+<!-- Cierre del elemento raíz -->

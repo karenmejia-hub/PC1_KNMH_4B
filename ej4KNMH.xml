@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TRANSFERENCIA DE DATOS-->
+<!--KNMH CLAVE 9-->
+
+<factura>
+    <!-- Contiene toda la información de la factura -->
+
+    <fecha>15/05/2024</fecha>
+    <!-- Fecha en la que se realizó la factura -->
+
+    <cliente>
+        <!-- Contiene los datos del cliente -->
+
+        <nombre>Noemy Mejia</nombre>
+        <!-- Nombre del cliente -->
+
+        <id>CLT-09</id>
+        <!-- Identificación del cliente -->
+
+    </cliente>
+    <!-- Cierre de los datos del cliente -->
+
+    <total>1250.00</total>
+    <!-- Total a pagar de la factura -->
+
+</factura>
+<!-- Cierre del elemento principal -->

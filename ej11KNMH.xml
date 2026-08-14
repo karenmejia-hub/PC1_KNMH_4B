@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--KNMH CLAVE 9-->
+<person age="18" city="Guatemala" active="true">
+    <!-- Elemento que contiene información de una persona.
+         Sus atributos indican edad, ciudad y estado -->
+
+    Noemy
+    <!-- Nombre de la persona -->
+
+</person>
+<!-- Cierre del elemento person -->

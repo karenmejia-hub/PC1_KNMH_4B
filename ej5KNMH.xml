@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- APLICACIONES WEB-->
+<!--KNMH CLAVE 9-->
+
+<productos>
+    <!-- Contiene la información de todos los productos -->
+
+    <probecado>
+        <!-- Primer producto -->
+
+        <id>101</id>
+        <!-- Identificación del producto -->
+
+        <marca>Nike</marca>
+        <!-- Marca del producto -->
+
+        <categoria>Camisetas</categoria>
+        <!-- Categoría del producto -->
+
+        <precio>199.00</precio>
+        <!-- Precio del producto -->
+
+    </probecado>
+    <!-- Cierre del primer producto -->
+    <producto>
+        <!-- Segundo producto -->
+
+        <id>102</id>
+        <!-- Identificación del producto -->
+
+        <marca>Adidas</marca>
+        <!-- Marca del producto -->
+
+        <categoria>Sudaderas</categoria>
+        <!-- Categoría del producto -->
+
+        <precio>299.00</precio>
+        <!-- Precio del producto -->
+
+    </producto>
+    <!-- Cierre del segundo producto -->
+
+</productos>
+<!-- Cierre del elemento principal -->

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<categoría nombre="Tecnología">
+    <!-- Elemento raíz que representa una categoría de libros -->
+
+    <libro titulo="Learning Amazon Web Services" autor="Noemy Mejia">
+        <!-- Contiene el título y el autor del libro como atributos -->
+
+        <precio>20 USD</precio>
+        <!-- Indica el precio del libro -->
+
+    </libro>
+    <!-- Cierre del elemento libro -->
+
+</categoría>
+<!-- Cierre de la categoría -->

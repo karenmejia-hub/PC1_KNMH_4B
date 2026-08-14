@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--KNMH CLAVE 9-->
+
+<documento>
+    <!-- Elemento raíz que contiene toda la información -->
+
+    <encabezado>Guia de Instalacion</encabezado>
+    <!-- Contiene el título o encabezado del documento -->
+
+    <parrafo>
+        Este es un párrafo de ejemplo que explica un paso del proceso
+    </parrafo>
+    <!-- Contiene una explicación sobre el proceso -->
+
+    <lista numerada="si">
+        <!-- Contiene los pasos que se deben seguir -->
+
+        <item>Paso 1: Conectar el equipo.</item>
+        <!-- Primer paso de la instalación -->
+
+        <item>Paso 2: Configurar la red.</item>
+        <!-- Segundo paso de la instalación -->
+
+        <item>Paso 3: Verificar la conexión.</item>
+        <!-- Tercer paso de la instalación -->
+
+    </lista>
+    <!-- Cierre de la lista de pasos -->
+
+</documento>
+<!-- Cierre del elemento raíz -->

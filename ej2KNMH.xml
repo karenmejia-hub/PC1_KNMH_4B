@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--KNMH CLAVE 9-->
+
+<profesor>
+    <!-- Contiene toda la información del profesor -->
+
+    <nombre>Noemy</nombre>
+    <!-- Nombre del profesor -->
+
+    <apellidos>Mejia</apellidos>
+    <!-- Apellidos del profesor -->
+
+    <fecha-nacimiento>
+        <!-- Contiene la fecha de nacimiento -->
+
+        <dia>14</dia>
+        <!-- Día de nacimiento -->
+
+        <mes>7</mes>
+        <!-- Mes de nacimiento -->
+
+        <año>2008</año>
+        <!-- Año de nacimiento -->
+
+    </fecha-nacimiento>
+    <!-- Cierre de la fecha de nacimiento -->
+
+</profesor>
+<!-- Cierre del elemento principal -->
